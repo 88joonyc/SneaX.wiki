@@ -13,6 +13,3 @@ Schema of the PostgresQL database
 ## [Frontend Routes](https://github.com/88joonyc/SneaX/wiki/FrontEnd-Routes)
 Routes that return HTML page that user can interact with
 
-## [API Routes](https://github.com/88joonyc/feelbrite/wiki/API-routes)
-API routes used for AJAX requests that return JSON objects from the database 
-
