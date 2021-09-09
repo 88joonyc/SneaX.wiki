@@ -1,1 +1,18 @@
-Welcome to the SneaX wiki!
+# Welcome to SneaX Wiki
+
+
+## [Feature List](https://github.com/88joonyc/SneaX/wiki/Feature-List)
+List of minimum viable product features, MVP
+
+## [User Stories](https://github.com/88joonyc/SneaX/wiki/User-Stories)
+User's guide to our website
+
+## [Database Schema](https://github.com/88joonyc/SneaX/wiki/Database-Schema)
+Schema of the PostgresQL database
+
+## [Frontend Routes](https://github.com/88joonyc/SneaX/wiki/FrontEnd-Routes)
+Routes that return HTML page that user can interact with
+
+## [API Routes](https://github.com/88joonyc/feelbrite/wiki/API-routes)
+API routes used for AJAX requests that return JSON objects from the database 
+
